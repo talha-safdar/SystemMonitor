@@ -1,0 +1,16 @@
+export component MainWindow inherits Window {
+    title: "System Monitor";
+    width: 800px;
+    height: 500px;
+    background: #181818;
+
+    in property <string> message;
+
+    Text {
+        text: root.message;
+        color: white;
+        font-size: 34px;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+}
